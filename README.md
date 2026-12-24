@@ -73,7 +73,7 @@ corporateAIBot_Ollama/
 │   ├── fictional_universe/          # Архив учебной БЗ (31 .txt, изменённая вселенная Star Wars)
 │   	└── terms_map.json               # Словарь подмены сущностей Star Wars -> Aetheria 
 │   ├── knowledge_base/              # Рабочая БЗ: 15 .txt (Apache NiFi) + security_test_canary.txt
-│   ├── raw_confluence/              # Исходные PDF (15 руководств Confluence)
+│   ├── raw_confluence/              # Исходные PDF: создаётся локально, в репозитории не хранится
 (исторический)
 │
 ├── chroma_db/                       # Персистентное хранилище: векторы ChromaDB + bm25_index.pkl
